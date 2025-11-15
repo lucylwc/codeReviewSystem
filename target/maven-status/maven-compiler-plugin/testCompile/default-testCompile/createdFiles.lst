@@ -1,0 +1,4 @@
+com\example\codereview\model\CodeReviewResultTest.class
+com\example\codereview\service\CodeReviewAIServiceTest.class
+com\example\codereview\service\GitServiceTest.class
+com\example\codereview\service\CodeReviewServiceTest.class
