@@ -1,0 +1,63 @@
+# Maven #
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE #
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# OS #
+.DS_Store
+Thumbs.db
+
+# Logs #
+*.log
+
+# Compiled class file
+*.class
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Spring Boot #
+*.original
+
+# STS #
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA #
+*.iml
+*.iws
+out/
+.idea/
+
+# VS Code #
+.vscode/
+
+# Test reports #
+target/surefire-reports/
+target/failsafe-reports/
+
+# Environment files #
+.env
+.env.local
+.env.*.local
+
+# Build output directories #
+bin/
+build/
+dist/
